@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Physio at Doorstep — Coming Soon</title>
+  <meta name="description" content="Mobile, in‑home physiotherapy. Launching soon in Hertfordshire and nearby areas." />
+  <!-- While prelaunch, keep pages out of Google. Change to index,follow on launch. -->
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #0e1a16;          /* deep green */
+      --bg2:#0b1311;          /* darker */
+      --fg: #ecfdf5;          /* mint white */
+      --muted:#a7f3d0;        /* soft mint */
+      --brand:#34d399;        /* emerald */
+      --accent:#7dd3fc;       /* sky */
+      --card: rgba(255,255,255,.06);
+      --border: rgba(255,255,255,.12);
+      --radius: 18px;
+      --shadow: 0 12px 30px rgba(0,0,0,.35);
+      --max: 980px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--fg);background:radial-gradient(1200px 800px at 20% 0%, #123125 0%, transparent 60%), radial-gradient(1000px 700px at 90% 10%, #0c2a20 0%, transparent 60%), linear-gradient(180deg,var(--bg),var(--bg2));}
+
+    .wrap{min-height:100%;display:grid;place-items:center;padding:clamp(18px,4vw,36px)}
+    .card{width:100%;max-width:var(--max);background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.04));border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+
+    header{display:flex;gap:14px;align-items:center;padding:18px 20px;border-bottom:1px solid var(--border);backdrop-filter:saturate(140%) blur(6px);}
+    .logo{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:conic-gradient(from 180deg at 50% 50%, var(--brand), var(--accent));box-shadow:0 6px 16px rgba(52,211,153,.35)}
+    .brand{font-weight:800;letter-spacing:.2px}
+
+    .content{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(18px,4vw,28px);padding:clamp(18px,4vw,28px)}
+    .pill{display:inline-flex;gap:.5rem;align-items:center;padding:.4rem .7rem;border:1px solid var(--border);border-radius:999px;background:rgba(255,255,255,.06);color:var(--muted);font-size:.9rem}
+    h1{font-size:clamp(1.8rem,4.5vw,3rem);line-height:1.05;margin:.6rem 0}
+    .lead{color:#d1fae5;font-size:clamp(1rem,2.4vw,1.2rem)}
+
+    .cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.1rem}
+    .btn{display:inline-block;padding:.9rem 1.2rem;border-radius:999px;font-weight:600;border:1px solid transparent}
+    .btn.primary{background:linear-gradient(135deg,var(--brand),#10b981);color:#062c22}
+    .btn.ghost{border-color:var(--border);background:rgba(255,255,255,.06);color:var(--fg)}
+
+    .panel{background:rgba(0,0,0,.25);border:1px dashed var(--border);border-radius:14px;padding:14px}
+    .list{display:grid;gap:.6rem;margin:.6rem 0}
+
+    .right{background:rgba(255,255,255,.03);border:1px solid var(--border);border-radius:14px;padding:14px}
+    .timer{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:.5rem}
+    .timebox{background:rgba(0,0,0,.25);border:1px solid var(--border);border-radius:12px;padding:10px;text-align:center}
+    .timebox h2{margin:2px 0 0;font-size:clamp(1.4rem,3.5vw,2rem)}
+    .timebox small{color:var(--muted)}
+
+    footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:14px 20px;border-top:1px solid var(--border);color:#8fe6c9}
+
+    @media (max-width: 880px){
+      .content{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="region" aria-label="Coming soon card">
+      <header>
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <div class="brand">Physio at Doorstep</div>
+          <div style="color:#b7fde2;font-size:.9rem">Mobile Physiotherapy</div>
+        </div>
+      </header>
+
+      <div class="content">
+        <div>
+          <span class="pill">🚪 We come to you • Hertfordshire & nearby</span>
+          <h1>We’re almost ready.</h1>
+          <p class="lead">Book expert physiotherapy in the comfort of your home or workplace — assessments, hands‑on treatment, and rehab plans that fit your day.</p>
+
+          <div class="panel" aria-label="Key services">
+            <strong>What’s launching:</strong>
+            <div class="list">
+              <div>• In‑home assessments & treatment</div>
+              <div>• Sports massage & injury rehab</div>
+              <div>• Post‑op care and return‑to‑sport plans</div>
+              <div>• Insurer support & reports</div>
+            </div>
+          </div>
+
+          <div class="cta">
+            <!-- Replace with your real email/phone before going live -->
+            <a class="btn primary" href="mailto:hello@physioatdoorstep.com?subject=Waitlist%20request&body=Hi%20Physio%20at%20Doorstep%2C%0D%0A%0DI'd%20like%20to%20join%20the%20waitlist.%20Please%20let%20me%20know%20when%20you%20launch.%0D%0A%0D%0AName%3A%0D%0APhone%3A%0D%0ALocation%3A">Join the waitlist</a>
+            <a class="btn ghost" href="https://wa.me/441234567890" target="_blank" rel="noopener">WhatsApp us</a>
+            <a class="btn ghost" href="tel:+441234567890">Call: +44 1234 567890</a>
+          </div>
+
+          <p style="margin-top:10px;color:#a7f3d0;font-size:.95rem">Prefer email? <a style="text-decoration:underline;color:#a7f3d0" href="mailto:hello@physioatdoorstep.com">hello@physioatdoorstep.com</a></p>
+        </div>
+
+        <div class="right" aria-live="polite">
+          <div style="display:flex;align-items:center;gap:.6rem;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M6 2h12a2 2 0 0 1 2 2v16l-8-4-8 4V4a2 2 0 0 1 2-2z" stroke="#a7f3d0" stroke-width="1.5"/></svg>
+            <strong>Launch countdown</strong>
+          </div>
+          <div class="timer" id="timer" aria-label="Countdown timer">
+            <div class="timebox"><h2 id="days">—</h2><small>Days</small></div>
+            <div class="timebox"><h2 id="hours">—</h2><small>Hours</small></div>
+            <div class="timebox"><h2 id="mins">—</h2><small>Mins</small></div>
+            <div class="timebox"><h2 id="secs">—</h2><small>Secs</small></div>
+          </div>
+          <p style="margin:.8rem 0 0;color:#a7f3d0;font-size:.95rem">Target launch: <strong id="launchDateLabel">15 Oct 2025</strong></p>
+          <p style="margin:.3rem 0 0;color:#8fe6c9;font-size:.92rem">Add to calendar (coming at launch): online booking, clinician profiles, and more.</p>
+        </div>
+      </div>
+
+      <footer>
+        <div>© <span id="y"></span> Physio at Doorstep</div>
+        <div style="opacity:.9">Privacy • Terms</div>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    // ====== LAUNCH DATE (EDIT THIS) ======
+    // Set your target launch date here (YYYY-MM-DD HH:MM:SS in local time)
+    const launch = new Date('2025-10-15T09:00:00');
+    document.getElementById('launchDateLabel').textContent = launch.toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'});
+
+    // Simple countdown
+    function tick(){
+      const now = new Date();
+      const diff = launch - now;
+      const d = Math.max(0, Math.floor(diff / 86400000));
+      const h = Math.max(0, Math.floor((diff % 86400000) / 3600000));
+      const m = Math.max(0, Math.floor((diff % 3600000) / 60000));
+      const s = Math.max(0, Math.floor((diff % 60000) / 1000));
+      document.getElementById('days').textContent = d;
+      document.getElementById('hours').textContent = h.toString().padStart(2,'0');
+      document.getElementById('mins').textContent = m.toString().padStart(2,'0');
+      document.getElementById('secs').textContent = s.toString().padStart(2,'0');
+    }
+    tick();
+    setInterval(tick, 1000);
+
+    // Year
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
